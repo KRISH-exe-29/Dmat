@@ -17,11 +17,11 @@ Two separate experiences: a blind, timed **Actual dMAT Test** and an untimed **P
 
 ---
 
-### ▶ Live app: **https://krishna-ittl.github.io/dmat-practice/** (hosted from the public repo [dmat-practice](https://github.com/krishna-ITTL/dmat-practice))
+### ▶ Live app: **https://krish-exe-29.github.io/dmat-practice/** (hosted from the public repo [dmat-practice](https://github.com/KRISH-exe-29/dmat-practice))
 
 ## Quick start (no technical knowledge needed)
 
-1. **[⬇ Download dMAT-Master-Practice.zip](https://github.com/krishna-ITTL/Dmat/raw/main/download/dMAT-Master-Practice.zip)** (about 4.5 MB).
+1. **[⬇ Download dMAT-Master-Practice.zip](https://github.com/KRISH-exe-29/Dmat/raw/main/download/dMAT-Master-Practice.zip)** (about 4.5 MB).
 2. Unzip it: on Windows, right-click → **Extract All…**; on a Mac, double-click it.
 3. Open the extracted folder and double-click **`dmat_master_practice.html`**. It opens in Chrome or Edge, with nothing to install and no internet needed.
 

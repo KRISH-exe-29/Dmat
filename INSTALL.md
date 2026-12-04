@@ -10,7 +10,7 @@ No technical knowledge needed. There is **nothing to install**: the app is a sin
 
 > This repository is private: you must be signed in to GitHub with an account the owner has invited, otherwise the link shows "404 – page not found".
 
-1. Click this link: **[⬇ Download dMAT-Master-Practice.zip](https://github.com/krishna-ITTL/Dmat/raw/main/download/dMAT-Master-Practice.zip)**
+1. Click this link: **[⬇ Download dMAT-Master-Practice.zip](https://github.com/KRISH-exe-29/Dmat/raw/main/download/dMAT-Master-Practice.zip)**
 2. Your browser downloads a file called **`dMAT-Master-Practice.zip`** (about 5 MB).
    - In Chrome, a small download icon appears at the top right; the file goes to your **Downloads** folder.
    - If the browser asks *"Keep or discard?"*, click **Keep**.
